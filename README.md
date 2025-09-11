@@ -1,4 +1,4 @@
-# Project Website Template — Authentication Focus (auth branch)
+# Project Website Template — Auth & Database Integrated
 
 # project-website-template
 Demo: https://yenchiah.github.io/project-website-template/
