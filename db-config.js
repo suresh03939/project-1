@@ -5,8 +5,12 @@ const db = {
   password: "password123",
 };
 
+/**
+ * Connect to the demo DB.
+ * @returns {boolean} true if the (mock) connection succeeded
+ */
 function connectDB() {
   console.log("Connected to DB at " + db.host);
-  return true; // allow callers to assert success
+  return true;
 }
 
